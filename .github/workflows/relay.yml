@@ -12,6 +12,8 @@ jobs:
   relay:
     runs-on: ubuntu-latest
     timeout-minutes: 355
+    env:
+      INSTANCE_ID: ${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
       - name: run
